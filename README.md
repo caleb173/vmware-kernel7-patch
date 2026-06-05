@@ -179,3 +179,4 @@ MIT — do whatever you want with it. Attribution appreciated but not required.
 ## Credits
 
 Patch developed by tracing compiler errors manually on a live Ubuntu 26.04 + kernel 7.0.0 system. Referenced kernel changelogs, Linux git history, and the [mkubecek/vmware-host-modules](https://github.com/mkubecek/vmware-host-modules) project for prior art on older kernel patches.
+Assisted by [Claude](https://claude.ai) (Anthropic) — AI pair programming throughout the debugging and patching session.
